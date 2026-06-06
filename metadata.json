@@ -1,0 +1,6 @@
+{
+  "name": "易经系辞经典解读",
+  "description": "精美、结构清晰且极易阅读的《易经·系辞传》由上传至下传全篇（共十五篇）经典文本及深度剖析导读，融合现代排版与古风美学。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
